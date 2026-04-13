@@ -1,0 +1,78 @@
+/* Reset dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Judul */
+h1 {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Menu navigasi */
+a {
+    text-decoration: none;
+    color: #333;
+    margin: 10px;
+}
+
+a:hover {
+    color: blue;
+}
+
+/* Container isi */
+body > h2, ul, p {
+    padding: 20px;
+}
+
+/* List */
+ul {
+    list-style: none;
+}
+
+/* Item wisata */
+li {
+    background: white;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Gambar */
+img {
+    border-radius: 10px;
+}
+
+/* Detail page */
+h2 {
+    color: #333;
+}
+
+/* Tombol kembali */
+a[href="index.html"] {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+}
+
+a[href="index.html"]:hover {
+    background-color: #555;
+}
+
+img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
